@@ -32,7 +32,7 @@ Dashboard Screenshots
 
 1. Executive Overview
 
-
+![Executive Overview](images/Executive-Overview.png)
 
 2. Product and Discount Analysis
 
