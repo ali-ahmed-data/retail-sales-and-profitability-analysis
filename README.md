@@ -36,11 +36,11 @@ Dashboard Screenshots
 
 2. Product and Discount Analysis
 
-
+![Product and Discount Analysis](images/Product-Discount-Analysis.png)
 
 3. Regional Analysis
 
-
+![Regional Analysis](images/Regional-Analysis.png)
 
 Key Findings
 
